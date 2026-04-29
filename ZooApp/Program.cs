@@ -17,7 +17,7 @@ Console.WriteLine(panda.Eat());
 Console.WriteLine(tiger.Eat());
 
 
-IZooAnimals zoo = new ZooAnimals();
+IZooAnimals zoo = new ZooAnimalsFiles();
 zoo.Name = "Copenhagen Zoo";
 Console.WriteLine(zoo);
 
